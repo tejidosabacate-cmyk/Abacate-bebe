@@ -1,0 +1,1083 @@
+/*=========================================
+    ABACATE BEBÉ
+    STYLE.CSS
+=========================================*/
+
+:root{
+
+    --primary:#7B7A4E;
+    --secondary:#A7AE80;
+    --accent:#C3CAA1;
+
+    --cream:#F9F6EF;
+    --beige:#E7D8C2;
+
+    --dark:#5F6540;
+    --text:#4A473D;
+
+    --pink:#E8B0A2;
+
+    --shadow:0 15px 35px rgba(0,0,0,.08);
+
+    --radius:20px;
+
+    --transition:.35s ease;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--cream);
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+}
+
+img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+.container{
+
+    width:min(1200px,92%);
+
+    margin:auto;
+
+}
+
+/*=========================
+        HEADER
+=========================*/
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    background:rgba(249,246,239,.95);
+
+    backdrop-filter:blur(10px);
+
+    z-index:999;
+
+    transition:.4s;
+
+}
+
+header .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 0;
+
+}
+
+.logo img{
+
+    width: 70px;
+
+    border-radius:50%;
+
+    transition:.6s;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+nav a{
+
+    color:var(--dark);
+
+    font-size:17px;
+
+    font-weight:500;
+
+    transition:.6s;
+
+}
+
+nav a:hover{
+
+    color:var(--primary);
+
+}
+
+/* HEADER AL HACER SCROLL */
+
+header.scrolled{
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+header.scrolled .container{
+
+    padding:8px 0;
+
+}
+
+header.scrolled .logo img{
+
+    width:55px;
+
+}
+
+/*=========================
+        HERO
+=========================*/
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+
+    background:url("ChatGPT\ Image\ 18\ jul\ 2026\,\ 21_10_58.png") center center/cover no-repeat;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.22);
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:800px;
+
+    color:white;
+
+}
+
+.hero span{
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    font-size:.95rem;
+
+}
+
+.hero h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:5.2rem;
+
+    margin:25px 0;
+
+    line-height:1.05;
+
+}
+
+.hero strong{
+
+    color:var(--cream);
+
+}
+
+.hero p{
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:16px 35px;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--dark);
+
+    transform:translateY(-3px);
+
+}
+
+.btn-secondary{
+
+    border:2px solid white;
+
+    color:white;
+
+    padding:16px 35px;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+}
+
+.btn-secondary:hover{
+
+    background:white;
+
+    color:var(--dark);
+
+}
+
+section{
+
+    padding:110px 0;
+
+}
+
+h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:3rem;
+
+    color:var(--dark);
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+}
+
+.section-text{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+/*=========================================
+        NUESTRA HISTORIA
+=========================================*/
+
+.about{
+
+    background:white;
+
+}
+
+.about-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+.about-image img{
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+
+}
+
+.about-image img:hover{
+
+    transform:scale(1.03);
+
+}
+
+.about-text h2{
+
+    text-align:left;
+
+}
+
+.about-text p{
+
+    font-size:1.05rem;
+
+    line-height:1.9;
+
+    margin-bottom:18px;
+
+}
+
+/*=========================================
+            PRODUCTOS
+=========================================*/
+
+.products{
+
+    background:var(--cream);
+
+}
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+
+    gap:35px;
+
+}
+
+/* TARJETA */
+
+.card{
+
+    background:white;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    transition:.35s;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/* IMAGEN */
+
+.card img{
+
+    height:320px;
+
+    object-fit:cover;
+
+}
+
+/* CONTENIDO */
+
+.card-body{
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    flex:1;
+
+}
+
+.categoria{
+
+    color:var(--primary);
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:10px;
+
+}
+
+.card h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:2rem;
+
+    color:var(--dark);
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    line-height:1.7;
+
+    margin-bottom:20px;
+
+}
+
+/* PRECIO */
+
+.precio{
+
+    font-size:1.7rem;
+
+    color:var(--dark);
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+/* BOTÓN */
+
+.card .btn-primary{
+
+    margin-top:auto;
+
+    width:100%;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    font-size:16px;
+
+}
+
+/* HOVER */
+
+.card .btn-primary:hover{
+
+    background:var(--dark);
+
+}
+
+/* ETIQUETA DESTACADO */
+
+.destacado{
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    background:#E8B0A2;
+
+    color:white;
+
+    padding:8px 14px;
+
+    border-radius:30px;
+
+    font-size:.75rem;
+
+    font-weight:600;
+
+}
+
+.card{
+
+    position:relative;
+
+}
+
+/*=========================================
+            BENEFICIOS
+=========================================*/
+
+.benefits{
+
+    background:white;
+
+}
+
+.benefits .container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+    gap:30px;
+
+}
+
+.benefit{
+
+    text-align:center;
+
+    padding:35px 25px;
+
+    border-radius:20px;
+
+    transition:.35s;
+
+}
+
+.benefit:hover{
+
+    background:var(--cream);
+
+    transform:translateY(-8px);
+
+}
+
+.benefit i{
+
+    font-size:3rem;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.benefit h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:2rem;
+
+    color:var(--dark);
+
+    margin-bottom:15px;
+
+}
+
+.benefit p{
+
+    line-height:1.8;
+
+}
+
+/*=========================================
+                GALERÍA
+=========================================*/
+
+.gallery{
+
+    background:var(--beige);
+
+    text-align:center;
+
+}
+
+.gallery-grid{
+
+    width:min(1200px,92%);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:18px;
+
+    margin-top:50px;
+
+}
+
+.gallery-grid img{
+
+    border-radius:18px;
+
+    aspect-ratio:1/1;
+
+    object-fit:cover;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.gallery-grid img:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+/*=========================================
+                CONTACTO
+=========================================*/
+
+.contact{
+
+    background:white;
+
+    text-align:center;
+
+}
+
+.contact p{
+
+    max-width:650px;
+
+    margin:20px auto 40px;
+
+    line-height:1.9;
+
+}
+
+.whatsapp-btn{
+
+    display:inline-block;
+
+    background:#25D366;
+
+    color:white;
+
+    padding:18px 40px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.whatsapp-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(37,211,102,.3);
+
+}
+
+/*=========================================
+                FOOTER
+=========================================*/
+
+footer{
+
+    background:var(--dark);
+
+    color:white;
+
+    text-align:center;
+
+    padding:70px 20px;
+
+}
+
+footer img{
+
+    width:120px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+    border-radius:50%;
+
+}
+
+footer p{
+
+    margin-bottom:25px;
+
+}
+
+.social{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-bottom:25px;
+
+}
+
+.social a{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,255,255,.1);
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.social a:hover{
+
+    background:var(--secondary);
+
+    color:var(--dark);
+
+}
+
+footer small{
+
+    opacity:.75;
+
+}
+
+/*=========================================
+        WHATSAPP FLOTANTE
+=========================================*/
+
+.whatsapp-float{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:95px;
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:#25D366;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+    z-index:999;
+
+}
+
+.whatsapp-float:hover{
+
+    transform:scale(1.1);
+
+}
+
+/*=========================================
+            BOTÓN SUBIR
+=========================================*/
+
+.backTop{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.3s;
+
+    z-index:999;
+
+}
+
+.backTop.visible{
+
+    opacity:1;
+
+    pointer-events:auto;
+
+}
+
+.backTop:hover{
+
+    background:var(--dark);
+
+    transform:translateY(-5px);
+
+}
+
+/*=========================================
+            ANIMACIONES
+=========================================*/
+
+.about,
+.products,
+.benefits,
+.gallery,
+.contact{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s;
+
+}
+
+.card,
+.benefit{
+
+    transition:.35s;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*=========================================
+        MENÚ HAMBURGUESA
+=========================================*/
+
+.menu-btn{
+
+    display:none;
+
+    border:none;
+
+    background:none;
+
+    font-size:30px;
+
+    color:var(--dark);
+
+    cursor:pointer;
+
+}
+
+@media (max-width:900px){
+
+    .menu-btn{
+        display:block;
+    }
+
+    nav{
+        display:none;
+        position:absolute;
+        top:70px;
+        right:20px;
+        width:250px;
+        background:#fff;
+        border-radius:15px;
+        box-shadow:0 15px 30px rgba(0,0,0,.15);
+        padding:20px;
+    }
+
+    nav.active{
+        display:block;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:20px;
+    }
+
+}
+/*=========================================
+            RESPONSIVE
+=========================================*/
+
+@media(max-width:900px){
+
+    .menu-btn{
+
+        display:block;
+
+    }
+
+    nav{
+
+        display:none;
+
+        position:absolute;
+
+        top:90px;
+
+        right:20px;
+
+        width:260px;
+
+        background:white;
+
+        border-radius:18px;
+
+        box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+        padding:25px;
+
+    }
+
+    nav.active{
+
+        display:block;
+
+    }
+
+    nav ul{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    .hero h1{
+
+        font-size:3.5rem;
+
+    }
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .hero h1{
+
+        font-size:2.7rem;
+
+    }
+
+    h2{
+
+        font-size:2.3rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .btn-primary,
+    .btn-secondary{
+
+        width:100%;
+
+    }
+
+}
+
